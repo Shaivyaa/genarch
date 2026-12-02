@@ -465,7 +465,7 @@ export const projects = [
     title: "Delhi Daredevils Sports Bar at IGI Airport Terminal 3",
     subtitle: "Hospitality & Entertainment | New Delhi",
     description:
-      "An IPL-themed sports bar bringing the excitement of cricket into the airport experience.",
+      "An IPL-themed sports bar bringing the excitement of cricket world into the airport experience.",
     image: "/services-images/delhi-daredevils1.jpg",
     imageone: "/services-images/delhi-daredevils2.jpg",
     imagetwo: "/services-images/delhi-daredevils3.jpg",
