@@ -186,7 +186,7 @@ const projectsData = [
     title: "Delhi Daredevils Sports Bar at IGI Airport Terminal 3",
     slug: "delhi-daredevils-sports-bar-at-igi-airport-terminal",
     category: ["Hospitality & Entertainment"],
-    image: "/services-images/delhi-daredevils-out.jpg",
+    image: "/services-images/daredevil1.jpg",
   },
   // {
   //   id: 26,

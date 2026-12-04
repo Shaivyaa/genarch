@@ -694,7 +694,7 @@ const slides = [
   // },
   {
     title: "Delhi Daredevils Sports Bar at IGI Airport Terminal 3",
-    image: "/services-images/delhi-daredevils-out.jpg",
+    image: "/services-images/daredevil1.jpg",
     slug: "delhi-daredevils-sports-bar-at-igi-airport-terminal",
   },
   // {
