@@ -702,6 +702,11 @@ const slides = [
   //   image: "/services-images/kfc-abu-out.jpeg",
   //   slug: "kfc-mount-abu",
   // },
+  {
+    title: "Airport Lounge",
+    image: "/services-images/airport-lounge-out.jpg",
+    slug: "airport-lounge",
+  },
 ];
 
 export default function RahmanSlider() {

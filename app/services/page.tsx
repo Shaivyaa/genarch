@@ -195,6 +195,13 @@ const projectsData = [
   //   category: ["Hospitality & Entertainment"],
   //   image: "/services-images/kfc-abu-out.jpeg",
   // },
+  {
+    id: 27,
+    title: "Airport Lounge",
+    slug: "airport-lounge",
+    category: ["Hospitality & Entertainment"],
+    image: "/services-images/airport-tri-out-new.jpeg",
+  },
 ];
 
 const categories = [

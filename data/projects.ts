@@ -497,4 +497,23 @@ export const projects = [
     details:
       "Genarch designed the KFC outlet in Mount Abu to create a visually striking presence within its surroundings. A curved façade with vertical architectural elements and prominent illuminated signage enhances brand visibility, while double-height glazing introduces openness and transparency. Warm lighting highlights the structure at night, transforming the outlet into a distinctive archit",
   },
+  {
+    id: "27",
+    slug: "airport-lounge",
+    title: "Airport Lounge",
+    subtitle: "Residential | Trivandrum",
+    description:
+      " A premium airport lounge designed for comfort and a refined travel experience.",
+    image: "/services-images/airport-tri1-new.jpeg",
+    imageone: "/services-images/airport-tri2-new.jpeg",
+    imagetwo: "/services-images/airport-lounge3.jpg",
+    client: "Adani Group",
+    // area: "--",
+    status: "Completed",
+    team: "Genarch Genesis Architects Pvt. Ltd.",
+    imageleft: "/services-images/airport-lounge-left.jpg",
+    imageright: "/services-images/airport-lounge-right.jpg",
+    details:
+      "Genarch designed this lounge at Trivandrum Airport to offer travelers a calm and comfortable space before their journey. Warm wood finishes, textured materials, and statement lighting create a sophisticated ambience. Thoughtfully planned lounge and dining seating zones, along with a clear spatial layout, ensure smooth movement and a seamless hospitality experience.",
+  },
 ];
