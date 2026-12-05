@@ -37,13 +37,13 @@ const projectsData = [
     category: ["Hospitality & Entertainment"],
     image: "/services-images/thirdwave-out.jpg",
   },
-  {
-    id: 5,
-    title: "Costa Coffee",
-    slug: "costa-coffee",
-    category: ["Hospitality & Entertainment"],
-    image: "/services-images/costa-goa-neww.jpg",
-  },
+  // {
+  //   id: 5,
+  //   title: "Costa Coffee",
+  //   slug: "costa-coffee",
+  //   category: ["Hospitality & Entertainment"],
+  //   image: "/services-images/costa-goa-neww.jpg",
+  // },
 
   {
     id: 6,
@@ -195,13 +195,13 @@ const projectsData = [
   //   category: ["Hospitality & Entertainment"],
   //   image: "/services-images/kfc-abu-out.jpeg",
   // },
-  {
-    id: 27,
-    title: "Airport Lounge",
-    slug: "airport-lounge",
-    category: ["Hospitality & Entertainment"],
-    image: "/services-images/airport-tri-out-new.jpeg",
-  },
+  // {
+  //   id: 27,
+  //   title: "Airport Lounge",
+  //   slug: "airport-lounge",
+  //   category: ["Hospitality & Entertainment"],
+  //   image: "/services-images/airport-tri-out-new.jpeg",
+  // },
 ];
 
 const categories = [

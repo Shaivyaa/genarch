@@ -75,25 +75,25 @@ export const projects = [
     details:
       "Genarch designed the Third Wave Coffee outlet at Lucknow Airport as a welcoming stop for travelers before their journey. The space features a clean, minimal façade with warm neutral tones and contemporary seating suited for quick dwell times. A well-lit service counter highlights the coffee experience, while subtle textures and patterns enhance the modern café aesthetic.",
   },
-  {
-    id: "5",
-    slug: "costa-coffee",
-    title: "costa-coffee",
-    subtitle: "Hospitality & Entertainment | Retail Interior",
-    description:
-      "A modern industrial café softened by biophilic warmth and community focused design.",
-    image: "/services-images/costa-goa1.jpg",
-    imageone: "/services-images/costa-goa2.jpg",
-    imagetwo: "/services-images/costa-goa-neww.jpg",
-    client: "Costa Coffee",
-    // area: "--",
-    status: "Completed",
-    team: "Genarch Design Team",
-    imageleft: "/services-images/costa-left.jpg",
-    imageright: "/services-images/costa-right.jpg",
-    details:
-      "This coffee outlet is designed around a modern industrial biophilic concept, balancing urban character with warmth and comfort. Exposed ceilings, visible service lines, and clean architectural geometry create an industrial base, softened through natural wood finishes, muted pastel accents, and thoughtfully integrated greenery across the space. Soft green pendant lighting, curved seating elements, and layered ambient lighting create a relaxed and welcoming café atmosphere. Custom wall graphics and open shelving introduce brand storytelling while adding visual depth and personality to the interior environment. The spatial layout combines communal tables, intimate lounge seating, and an efficient service counter, supporting both social interaction and individual work sessions. The result is a vibrant yet comfortable café setting designed to enhance everyday customer experience.",
-  },
+  // {
+  //   id: "5",
+  //   slug: "costa-coffee",
+  //   title: "costa-coffee",
+  //   subtitle: "Hospitality & Entertainment | Retail Interior",
+  //   description:
+  //     "A modern industrial café softened by biophilic warmth and community focused design.",
+  //   image: "/services-images/costa-goa1.jpg",
+  //   imageone: "/services-images/costa-goa2.jpg",
+  //   imagetwo: "/services-images/costa-goa-neww.jpg",
+  //   client: "Costa Coffee",
+  //   // area: "--",
+  //   status: "Completed",
+  //   team: "Genarch Design Team",
+  //   imageleft: "/services-images/costa-left.jpg",
+  //   imageright: "/services-images/costa-right.jpg",
+  //   details:
+  //     "This coffee outlet is designed around a modern industrial biophilic concept, balancing urban character with warmth and comfort. Exposed ceilings, visible service lines, and clean architectural geometry create an industrial base, softened through natural wood finishes, muted pastel accents, and thoughtfully integrated greenery across the space. Soft green pendant lighting, curved seating elements, and layered ambient lighting create a relaxed and welcoming café atmosphere. Custom wall graphics and open shelving introduce brand storytelling while adding visual depth and personality to the interior environment. The spatial layout combines communal tables, intimate lounge seating, and an efficient service counter, supporting both social interaction and individual work sessions. The result is a vibrant yet comfortable café setting designed to enhance everyday customer experience.",
+  // },
   {
     id: "6",
     slug: "absolute-barbeque",
@@ -497,23 +497,23 @@ export const projects = [
     details:
       "Genarch designed the KFC outlet in Mount Abu to create a visually striking presence within its surroundings. A curved façade with vertical architectural elements and prominent illuminated signage enhances brand visibility, while double-height glazing introduces openness and transparency. Warm lighting highlights the structure at night, transforming the outlet into a distinctive archit",
   },
-  {
-    id: "27",
-    slug: "airport-lounge",
-    title: "Airport Lounge",
-    subtitle: "Residential | Trivandrum",
-    description:
-      " A premium airport lounge designed for comfort and a refined travel experience.",
-    image: "/services-images/airport-tri1-new.jpeg",
-    imageone: "/services-images/airport-tri2-new.jpeg",
-    imagetwo: "/services-images/airport-lounge3.jpg",
-    client: "Adani Group",
-    // area: "--",
-    status: "Completed",
-    team: "Genarch Genesis Architects Pvt. Ltd.",
-    imageleft: "/services-images/airport-lounge-left.jpg",
-    imageright: "/services-images/airport-lounge-right.jpg",
-    details:
-      "Genarch designed this lounge at Trivandrum Airport to offer travelers a calm and comfortable space before their journey. Warm wood finishes, textured materials, and statement lighting create a sophisticated ambience. Thoughtfully planned lounge and dining seating zones, along with a clear spatial layout, ensure smooth movement and a seamless hospitality experience.",
-  },
+  // {
+  //   id: "27",
+  //   slug: "airport-lounge",
+  //   title: "Airport Lounge",
+  //   subtitle: "Residential | Trivandrum",
+  //   description:
+  //     " A premium airport lounge designed for comfort and a refined travel experience.",
+  //   image: "/services-images/airport-tri1-new.jpeg",
+  //   imageone: "/services-images/airport-tri2-new.jpeg",
+  //   imagetwo: "/services-images/airport-lounge3.jpg",
+  //   client: "Adani Group",
+  //   // area: "--",
+  //   status: "Completed",
+  //   team: "Genarch Genesis Architects Pvt. Ltd.",
+  //   imageleft: "/services-images/airport-lounge-left.jpg",
+  //   imageright: "/services-images/airport-lounge-right.jpg",
+  //   details:
+  //     "Genarch designed this lounge at Trivandrum Airport to offer travelers a calm and comfortable space before their journey. Warm wood finishes, textured materials, and statement lighting create a sophisticated ambience. Thoughtfully planned lounge and dining seating zones, along with a clear spatial layout, ensure smooth movement and a seamless hospitality experience.",
+  // },
 ];

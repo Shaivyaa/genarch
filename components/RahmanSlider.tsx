@@ -589,11 +589,11 @@ const slides = [
     image: "/services-images/thirdwave-out.jpg",
     slug: "third-wave-coffee-at-lucknow-airport",
   },
-  {
-    title: "Costa Coffee",
-    image: "/services-images/costa-goa-neww.jpg",
-    slug: "costa-coffee",
-  },
+  // {
+  //   title: "Costa Coffee",
+  //   image: "/services-images/costa-goa-neww.jpg",
+  //   slug: "costa-coffee",
+  // },
   {
     title: "Absolute Barbeque",
     image: "/services-images/bbq-out-neww.jpg",
@@ -702,11 +702,11 @@ const slides = [
   //   image: "/services-images/kfc-abu-out.jpeg",
   //   slug: "kfc-mount-abu",
   // },
-  {
-    title: "Airport Lounge",
-    image: "/services-images/airport-lounge-out.jpg",
-    slug: "airport-lounge",
-  },
+  // {
+  //   title: "Airport Lounge",
+  //   image: "/services-images/airport-lounge-out.jpg",
+  //   slug: "airport-lounge",
+  // },
 ];
 
 export default function RahmanSlider() {
