@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Montserrat, Poppins } from "next/font/google";
 
-import "./globals.css";
+// import "./globals.css";
 
 // const poppins = Crimson_Text({
 //   weight: ["400", "600", "700"],
