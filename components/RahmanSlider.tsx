@@ -701,12 +701,27 @@ const slides = [
   //   title: "KFC, Mount Abu",
   //   image: "/services-images/kfc-abu-out.jpeg",
   //   slug: "kfc-mount-abu",
-  // },
-  // {
-  //   title: "Airport Lounge",
-  //   image: "/services-images/airport-lounge-out.jpg",
-  //   slug: "airport-lounge",
-  // },
+  // }
+  {
+    title: "Hotel at Nadaun",
+    image: "/services-images/Hotel-nadaun-hero.jpg",
+    slug: "hotel-at-nadaun",
+  },
+  {
+    title: "Sukh Ashray Centre",
+    slug: "sukh-ashray-centre",
+    image: "/services-images/sukh-ashray-hero.jpg",
+  },
+  {
+    title: "Indoor Sports Stadium",
+    slug: "indoor-sports-stadium",
+    image: "/services-images/indoor-stadium-hero.jpg",
+  },
+  {
+    title: "Centre of Excellence",
+    slug: "centre-of-excellence",
+    image: "/services-images/center-of-excellence-hero.jpg",
+  },
 ];
 
 export default function RahmanSlider() {

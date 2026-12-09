@@ -533,15 +533,15 @@ export default function ProjectPage() {
             {project.title}
           </h1>
 
-          {/* <div className="relative rounded-xl overflow-hidden">
+          <div className="relative rounded-xl overflow-hidden">
             <img
               src={project.imageone}
               alt={project.title}
               className="rounded-xl"
             />
-          </div> */}
+          </div>
 
-          <div className="mx-auto text-center border-t-2 border-[#563433] pb-10">
+          <div className="mx-auto text-center pb-10">
             <p className="text-2xl my-4">{project.subtitle}</p>
             <p className="text-xl">{project.description}</p>
           </div>

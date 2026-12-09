@@ -195,13 +195,34 @@ const projectsData = [
   //   category: ["Hospitality & Entertainment"],
   //   image: "/services-images/kfc-abu-out.jpeg",
   // },
-  // {
-  //   id: 27,
-  //   title: "Airport Lounge",
-  //   slug: "airport-lounge",
-  //   category: ["Hospitality & Entertainment"],
-  //   image: "/services-images/airport-tri-out-new.jpeg",
-  // },
+  {
+    id: 27,
+    title: "Hotel at Nadaun",
+    slug: "hotel-at-nadaun",
+    category: ["Hospitality & Entertainment"],
+    image: "/services-images/Hotel-nadaun-hero.jpg",
+  },
+  {
+    id: 28,
+    title: "Sukh Ashray Centre",
+    slug: "sukh-ashray-centre",
+    category: ["Institutional"],
+    image: "/services-images/sukh-ashray-hero.jpg",
+  },
+  {
+    id: 29,
+    title: "Indoor Sports Stadium",
+    slug: "indoor-sports-stadium",
+    category: ["Infrastructure"],
+    image: "/services-images/indoor-stadium-hero.jpg",
+  },
+  {
+    id: 30,
+    title: "Centre of Excellence",
+    slug: "centre-of-excellence",
+    category: ["Institutional"],
+    image: "/services-images/center-of-excellence-hero.jpg",
+  },
 ];
 
 const categories = [
