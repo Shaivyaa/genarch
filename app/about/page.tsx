@@ -6,7 +6,7 @@ import Image, { StaticImageData } from "next/image";
 import StudioImg from "@/public/images/contact.jpg";
 import TeamImg from "@/public/images/aboutUs-team.jpg";
 import OfficeImg from "@/public/images/office.jpg";
-import AtulImg from "@/public/images/atulSharma.jpg";
+import AtulImg from "@/public/images/AtulSharma-img.jpg";
 import NavjotImg from "@/public/images/navjyot.jpg";
 import services1 from "@/public/services-images/kindergarten1-new.jpg";
 import services2 from "@/public/images/service-img2.jpg";
@@ -183,7 +183,7 @@ export default function About() {
                     src={member.img}
                     alt={member.name}
                     width={600}
-                    height={400}
+                    height={500}
                     className="w-full object-cover rounded-[28px] mb-4"
                   />
                   <div className="flex items-center justify-between">
