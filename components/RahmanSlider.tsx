@@ -723,7 +723,7 @@ const slides = [
     image: "/services-images/center-of-excellence-hero.jpg",
   },
   {
-    title: "Himachal Niketane",
+    title: "Himachal Niketan",
     slug: "himachal-niketan",
     image: "/services-images/niketan1.jpeg",
   },

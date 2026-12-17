@@ -606,7 +606,7 @@ export const servicesdata = [
   {
     id: "31",
     slug: "himachal-niketan",
-    title: "Himachal Niketane",
+    title: "Himachal Niketan",
     category: ["Hospitality & Entertainment"],
     subtitle: "Hospitality & Entertainment | Dwarka, New Delhi",
     description:
