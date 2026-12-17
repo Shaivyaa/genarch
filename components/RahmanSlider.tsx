@@ -722,6 +722,11 @@ const slides = [
     slug: "centre-of-excellence",
     image: "/services-images/center-of-excellence-hero.jpg",
   },
+  {
+    title: "Himachal Niketane",
+    slug: "himachal-niketan",
+    image: "/services-images/niketan1.jpeg",
+  },
 ];
 
 export default function RahmanSlider() {

@@ -223,6 +223,13 @@ const projectsData = [
     category: ["Institutional"],
     image: "/services-images/center-of-excellence-hero.jpg",
   },
+  {
+    id: 31,
+    title: "Himachal Niketan",
+    slug: "himachal-niketan",
+    category: ["Hospitality & Entertainment"],
+    image: "/services-images/niketan1.jpeg",
+  },
 ];
 
 const categories = [

@@ -573,4 +573,24 @@ export const projects = [
     details:
       "The Centre of Excellence follows the slope in a series of curved buildings that wrap around a central green. Bridges link the wings across changes in level, while covered balconies look into the courtyard and across the hillside. Deep roof overhangs and bands of reddish-brown cladding tie the buildings together. The lower terraces bring a separate hall and outdoor courts into the campus, with planted paths linking them to the upper buildings. The courtyard provides a common reference point as people move between buildings at different levels.",
   },
+  {
+    id: "31",
+    slug: "himachal-niketan",
+    title: "Himachal Niketane",
+    category: ["Hospitality & Entertainment"],
+    subtitle: "Hospitality & Entertainment | Dwarka, New Delhi",
+    description:
+      "A state guest house in Dwarka that draws on the landscape, architecture and craft traditions of Himachal Pradesh.",
+    image: "/services-images/niketan1.jpeg",
+    imageone: "/services-images/niketan4.jpeg",
+    imagetwo: "/services-images/niketan5.jpeg",
+    client: "Government of Himachal Pradesh, Public Works Department",
+    // area: "--",
+    status: "Completion stage",
+    team: "Genarch Genesis Architects Pvt. Ltd.",
+    imageleft: "/services-images/niketan2.jpeg",
+    imageright: "/services-images/niketan3.jpeg",
+    details:
+      "Himachal Niketan was designed to give people arriving from Himachal Pradesh a familiar place to stay in Delhi, including students and job seekers settling into the city. Pitched roofs recall traditional hill buildings, tall timber-toned columns evoke cedar trees, and geometric lattice screens draw on patterns from Himachali caps and textiles. A deep canopy shelters the approach to the entrance. Inside, a relief mural brings together mountains, traditional buildings and flowing water, while an illuminated ceiling traces the contours of the terrain. Guest rooms, student dormitories and landscaped gardens give visitors places to rest and spend time together.",
+  },
 ];
