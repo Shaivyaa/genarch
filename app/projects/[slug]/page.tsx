@@ -533,7 +533,7 @@ export default function ProjectPage() {
             {project.title}
           </h1>
 
-          <div className="relative rounded-xl overflow-hidden">
+          <div className="relative rounded-xl place-items-center overflow-hidden">
             <img
               src={project.imageone}
               alt={project.title}

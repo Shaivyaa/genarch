@@ -570,7 +570,7 @@ const SCROLL_KEY = "rahmanSliderScrollY";
 const slides = [
   {
     title: "PVR at Elan Miracle Mall",
-    image: "/services-images/pvr-ggn-out-new.jpg",
+    image: "/services-images/elan-miracle-1.webp",
     slug: "pvr-at-elan-miracle-mall",
     hero: true,
   },
@@ -581,12 +581,12 @@ const slides = [
   // },
   {
     title: "Chaayos",
-    image: "/services-images/chaayos-out.jpg",
+    image: "/services-images/chaayos-1.webp",
     slug: "chaayos",
   },
   {
     title: "Third Wave Coffee at Lucknow Airport",
-    image: "/services-images/thirdwave-out.jpg",
+    image: "/services-images/TWC-LKO-1.webp",
     slug: "third-wave-coffee-at-lucknow-airport",
   },
   // {
@@ -596,12 +596,12 @@ const slides = [
   // },
   {
     title: "Absolute Barbeque",
-    image: "/services-images/bbq-out-neww.jpg",
+    image: "/services-images/absolute-barbeque-1.webp",
     slug: "absolute-barbeque",
   },
   {
     title: "Clubhouse at Palampur",
-    image: "/services-images/clubhouse-out-neww.jpg",
+    image: "/services-images/clubhouse-palampur-1.webp",
     slug: "clubhouse-at-palampur",
   },
 
@@ -627,64 +627,64 @@ const slides = [
   // },
   {
     title: "Farzi Cafe at Airport Terminal",
-    image: "/services-images/farzi-out.jpg",
+    image: "/services-images/farzi-cafe-1.webp",
     slug: "farzi-cafe-at-airport-terminal",
   },
   {
     title: "Naivedyam",
-    image: "/services-images/naivedyam-out-img.jpg",
+    image: "/services-images/naivedyam-1.webp",
     slug: "naivedyam",
   },
   {
     title: "TGI Fridays",
-    image: "/services-images/tgi-out.jpg",
+    image: "/services-images/tgf-1.webp",
     slug: "tgi-fridays",
   },
 
   {
     title: "Wellness Center, Nadaun",
-    image: "/images/img5.jpg",
+    image: "/services-images/wellness-centre-1.webp",
     slug: "wellness-centre-nadaun",
   },
   {
     title: " Farmhouse at Greater Noida",
-    image: "/images/farmhouse-out-new.jpg",
+    image: "/services-images/farmhouse-1.webp",
     slug: "farmhouse-at-greater-noida",
   },
   {
     title: "Corporate Office Building, Gurugram",
-    image: "/images/img3.jpg",
+    image: "/services-images/corporate-office-1.webp",
     slug: "corporate-office-building",
   },
   {
     title: "Dharav School, Junior Wing",
-    image: "/images/dharav-school-out.jpg",
+    image: "/services-images/dharav-school-01.webp",
     slug: "dharav-school-juinor-wing",
   },
   {
     title: "Dubai Villa",
-    image: "/services-images/dubai-villa.jpg",
+    image: "/services-images/dubai-villa-01.webp",
     slug: "dubai-villa",
   },
 
   {
     title: "Dharav School, Senior Wing",
-    image: "/services-images/dharav-senior.jpg",
+    image: "/services-images/dharav-school-senior-01.webp",
     slug: "dharav-school-senior-wing",
   },
   {
     title: "Kindergarten & Playschool at Palampur",
-    image: "/services-images/kindergarten.jpg",
+    image: "/services-images/kindergarten-playschool-palampur-01.webp",
     slug: "kindergarten-and-playschool-at-palampur",
   },
   {
     title: "Corporate Office Interior",
-    image: "/services-images/medical-out.jpg",
+    image: "/services-images/medical-office-01.webp",
     slug: "corporate-office-interior-medical-equipment-company",
   },
   {
     title: "Airport Lounge",
-    image: "/services-images/airport-lounge-out.jpg",
+    image: "/services-images/airport-lounge-01.webp",
     slug: "airport-lounge",
   },
   // {
@@ -694,7 +694,7 @@ const slides = [
   // },
   {
     title: "Delhi Daredevils Sports Bar at IGI Airport Terminal 3",
-    image: "/services-images/daredevil1.jpg",
+    image: "/services-images/delhi-daredevils-01.webp",
     slug: "delhi-daredevils-sports-bar-at-igi-airport-terminal",
   },
   // {
@@ -704,28 +704,28 @@ const slides = [
   // }
   {
     title: "Hotel at Nadaun",
-    image: "/services-images/Hotel-nadaun-hero.jpg",
+    image: "/services-images/hotel-nadaun-01.webp",
     slug: "hotel-at-nadaun",
   },
   {
     title: "Sukh Ashray Centre",
     slug: "sukh-ashray-centre",
-    image: "/services-images/sukh-ashray-hero.jpg",
+    image: "/services-images/sukh-ashray-01.webp",
   },
   {
     title: "Indoor Sports Stadium",
     slug: "indoor-sports-stadium",
-    image: "/services-images/indoor-stadium-hero.jpg",
+    image: "/services-images/indoor-stadium-02.webp",
   },
   {
     title: "Centre of Excellence",
     slug: "centre-of-excellence",
-    image: "/services-images/center-of-excellence-hero.jpg",
+    image: "/services-images/centre-of-excellence-01.webp",
   },
   {
     title: "Himachal Niketan",
     slug: "himachal-niketan",
-    image: "/services-images/niketan1.jpeg",
+    image: "/services-images/himachal-niketan-01.webp",
   },
 ];
 
@@ -1013,6 +1013,7 @@ function MobileSlide({
         priority={hero}
         sizes="100vw"
         className="object-cover"
+        preload
       />
 
       <div className="absolute inset-0 bg-black/40" />
